@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 15.9% | 14.7–16.9% | 14.4–17.1% | 14.2–17.4% | 13.7–17.8% |
+| N/A | [Poll Average](average.html) | 15.5% | 14.7–16.4% | 14.4–16.6% | 14.1–16.8% | 13.7–17.3% |
+| [20 October–11 November 2026](2026-11-11-Verian.html) | Verian <br> Helsingin Sanomat | 15.6% | 14.9–16.4% | 14.7–16.6% | 14.5–16.8% | 14.2–17.1% |
 | [12 October–3 November 2026](2026-11-03-Taloustutkimus.html) | Taloustutkimus <br> Yle | 15.4% | 14.4–16.4% | 14.2–16.7% | 13.9–17.0% | 13.5–17.5% |
 | [15 September–19 October 2026](2026-10-19-Verian.html) | Verian <br> Helsingin Sanomat | 16.2% | 15.4–17.1% | 15.2–17.3% | 15.0–17.6% | 14.6–18.0% |
 | [7 September–5 October 2026](2026-10-05-Taloustutkimus.html) | Taloustutkimus <br> Yle | 16.3% | 15.3–17.4% | 15.0–17.7% | 14.8–17.9% | 14.3–18.5% |
@@ -89,11 +90,11 @@ The following table shows the probability mass function per percentage block of 
 | 10.5–11.5% | 0% | 100% |  |
 | 11.5–12.5% | 0% | 100% |  |
 | 12.5–13.5% | 0.3% | 100% |  |
-| 13.5–14.5% | 6% | 99.7% |  |
-| 14.5–15.5% | 29% | 93% |  |
-| 15.5–16.5% | 45% | 64% | Median |
-| 16.5–17.5% | 18% | 19% |  |
-| 17.5–18.5% | 1.4% | 1.5% |  |
+| 13.5–14.5% | 8% | 99.7% |  |
+| 14.5–15.5% | 43% | 92% |  |
+| 15.5–16.5% | 43% | 49% | Median |
+| 16.5–17.5% | 6% | 6% |  |
+| 17.5–18.5% | 0.2% | 0.2% |  |
 | 18.5–19.5% | 0% | 0% |  |
 
 
@@ -106,6 +107,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 3 | 3 | 2–3 | 2–3 | 2–3 |
+| [20 October–11 November 2026](2026-11-11-Verian.html) | Verian <br> Helsingin Sanomat | 3 | 3 | 3 | 2–3 | 2–3 |
 | [12 October–3 November 2026](2026-11-03-Taloustutkimus.html) | Taloustutkimus <br> Yle | 3 | 3 | 2–3 | 2–3 | 2–3 |
 | [15 September–19 October 2026](2026-10-19-Verian.html) | Verian <br> Helsingin Sanomat | 3 | 3 | 3 | 3 | 2–3 |
 | [7 September–5 October 2026](2026-10-05-Taloustutkimus.html) | Taloustutkimus <br> Yle | 3 | 3 | 3 | 3 | 2–3 |
@@ -174,8 +176,8 @@ The following table shows the probability mass function per seat for the [poll a
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 5% | 100% |  |
-| 3 | 95% | 95% | Median |
+| 2 | 6% | 100% |  |
+| 3 | 94% | 94% | Median |
 | 4 | 0% | 0% |  |
 
 
