@@ -9,9 +9,9 @@ The table below lists the polls on which the average is based. They are the most
 | Period     | Polling firm/Commissioner(s) | VAS | VIHR | SDP | KESK | SFP | KOK | KD | PS | SIN | LIIK | VKK |
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
-| N/A | Poll Average | 11–14% <br> 2 | 7–10% <br> 1–2 | 20–24% <br> 4 | 12–15% <br> 2–3 | 3–5% <br> 0 | 14–18% <br> 2–3 | 2–4% <br> 0 | 14–18% <br> 2–3 | N/A <br> N/A | 2–3% <br> 0 | N/A <br> N/A |
+| N/A | Poll Average | 11–14% <br> 2 | 7–10% <br> 1 | 20–24% <br> 4 | 13–16% <br> 2–3 | 3–5% <br> 0 | 14–18% <br> 2–3 | 2–4% <br> 0 | 15–18% <br> 2–3 | N/A <br> N/A | 2–3% <br> 0 | N/A <br> N/A |
+| [16 November–12 December 2026](2026-12-12-Verian.html) | Verian <br> Helsingin Sanomat | 11–13% <br> 2 | 8–10% <br> 1 | 21–24% <br> 4 | 13–16% <br> 2–3 | 3–5% <br> 0 | 14–17% <br> 2–3 | 2–3% <br> 0 | 14–17% <br> 2–3 | N/A <br> N/A | 2–3% <br> 0 | N/A <br> N/A |
 | [4 November–1 December 2026](2026-12-01-Taloustutkimus.html) | Taloustutkimus <br> Yle | 11–14% <br> 2 | 7–10% <br> 1 | 20–24% <br> 3–4 | 12–16% <br> 2–3 | 3–5% <br> 0 | 14–18% <br> 2–3 | 2–4% <br> 0 | 15–19% <br> 3 | N/A <br> N/A | 2–3% <br> 0 | N/A <br> N/A |
-| [20 October–11 November 2026](2026-11-11-Verian.html) | Verian <br> Helsingin Sanomat | 11–13% <br> 2 | 8–10% <br> 1–2 | 22–24% <br> 4 | 12–15% <br> 2–3 | 3–5% <br> 0 | 15–17% <br> 2–3 | 3–4% <br> 0 | 14–17% <br> 2–3 | N/A <br> N/A | 2–3% <br> 0 | N/A <br> N/A |
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
 
 Only polls for which at least the sample size has been published are included in the table above.
@@ -41,16 +41,16 @@ Only polls for which at least the sample size has been published are included in
 
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| <a href="#vasemmistoliitto-(gue/ngl)">Vasemmistoliitto (GUE/NGL)</a> | 0.0% | 12.2% | 11.4–13.2% |11.2–13.5% | 11.0–13.8% | 10.6–14.4% |
-| <a href="#vihreä-liitto-(greens/efa)">Vihreä liitto (Greens/EFA)</a> | 0.0% | 8.8% | 7.7–9.5% |7.4–9.7% | 7.2–9.9% | 6.8–10.2% |
-| <a href="#suomen-sosialidemokraattinen-puolue-(s&d)">Suomen Sosialidemokraattinen Puolue (S&D)</a> | 0.0% | 22.5% | 20.9–23.6% |20.4–23.9% | 20.1–24.2% | 19.4–24.6% |
-| <a href="#suomen-keskusta-(re)">Suomen Keskusta (RE)</a> | 0.0% | 13.7% | 12.9–14.8% |12.7–15.1% | 12.5–15.4% | 12.1–16.1% |
-| <a href="#svenska-folkpartiet-i-finland-(re)">Svenska folkpartiet i Finland (RE)</a> | 0.0% | 4.0% | 3.5–4.5% |3.3–4.6% | 3.2–4.8% | 2.9–5.1% |
-| <a href="#kansallinen-kokoomus-(epp)">Kansallinen Kokoomus (EPP)</a> | 0.0% | 15.8% | 14.9–16.8% |14.7–17.2% | 14.4–17.5% | 14.0–18.2% |
-| <a href="#kristillisdemokraatit-(epp)">Kristillisdemokraatit (EPP)</a> | 0.0% | 3.1% | 2.6–3.5% |2.5–3.7% | 2.4–3.9% | 2.2–4.2% |
-| <a href="#perussuomalaiset-(ecr)">Perussuomalaiset (ECR)</a> | 0.0% | 16.0% | 14.9–17.7% |14.7–18.1% | 14.5–18.4% | 14.1–19.1% |
+| <a href="#vasemmistoliitto-(gue/ngl)">Vasemmistoliitto (GUE/NGL)</a> | 0.0% | 12.3% | 11.4–13.3% |11.1–13.6% | 10.9–13.8% | 10.5–14.4% |
+| <a href="#vihreä-liitto-(greens/efa)">Vihreä liitto (Greens/EFA)</a> | 0.0% | 8.5% | 7.6–9.3% |7.4–9.6% | 7.2–9.8% | 6.8–10.2% |
+| <a href="#suomen-sosialidemokraattinen-puolue-(s&d)">Suomen Sosialidemokraattinen Puolue (S&D)</a> | 0.0% | 22.2% | 20.8–23.5% |20.4–23.8% | 20.1–24.1% | 19.4–24.7% |
+| <a href="#suomen-keskusta-(re)">Suomen Keskusta (RE)</a> | 0.0% | 14.1% | 13.1–15.1% |12.8–15.4% | 12.6–15.6% | 12.1–16.2% |
+| <a href="#svenska-folkpartiet-i-finland-(re)">Svenska folkpartiet i Finland (RE)</a> | 0.0% | 4.0% | 3.4–4.5% |3.3–4.7% | 3.2–4.9% | 2.9–5.2% |
+| <a href="#kansallinen-kokoomus-(epp)">Kansallinen Kokoomus (EPP)</a> | 0.0% | 15.8% | 14.7–16.9% |14.5–17.2% | 14.2–17.6% | 13.8–18.2% |
+| <a href="#kristillisdemokraatit-(epp)">Kristillisdemokraatit (EPP)</a> | 0.0% | 2.8% | 2.3–3.5% |2.2–3.7% | 2.1–3.8% | 1.9–4.2% |
+| <a href="#perussuomalaiset-(ecr)">Perussuomalaiset (ECR)</a> | 0.0% | 16.3% | 15.1–17.7% |14.9–18.1% | 14.6–18.4% | 14.1–19.1% |
 | <a href="#sininen-tulevaisuus-(ecr)">Sininen tulevaisuus (ECR)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#liike-nyt-(ni)">Liike Nyt (NI)</a> | 0.0% | 2.3% | 1.9–2.7% |1.8–2.8% | 1.7–2.9% | 1.5–3.2% |
+| <a href="#liike-nyt-(ni)">Liike Nyt (NI)</a> | 0.0% | 2.4% | 1.9–2.9% |1.8–3.1% | 1.7–3.2% | 1.5–3.5% |
 | <a href="#valta-kuuluu-kansalle-(*)">Valta kuuluu kansalle (*)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 
 ### Liike Nyt (NI)
@@ -61,9 +61,9 @@ Only polls for which at least the sample size has been published are included in
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0.9% | 100% |  |
-| 1.5–2.5% | 75% | 99.1% | Median |
-| 2.5–3.5% | 24% | 24% |  |
-| 3.5–4.5% | 0% | 0% |  |
+| 1.5–2.5% | 60% | 99.1% | Median |
+| 2.5–3.5% | 39% | 39% |  |
+| 3.5–4.5% | 0.2% | 0.2% |  |
 | 4.5–5.5% | 0% | 0% |  |
 
 ### Svenska folkpartiet i Finland (RE)
@@ -75,9 +75,9 @@ Only polls for which at least the sample size has been published are included in
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
 | 1.5–2.5% | 0% | 100% |  |
-| 2.5–3.5% | 13% | 100% |  |
-| 3.5–4.5% | 80% | 87% | Median |
-| 4.5–5.5% | 7% | 7% |  |
+| 2.5–3.5% | 16% | 100% |  |
+| 3.5–4.5% | 75% | 84% | Median |
+| 4.5–5.5% | 10% | 10% |  |
 | 5.5–6.5% | 0.1% | 0.1% |  |
 | 6.5–7.5% | 0% | 0% |  |
 
@@ -99,11 +99,11 @@ Only polls for which at least the sample size has been published are included in
 | 8.5–9.5% | 0% | 100% |  |
 | 9.5–10.5% | 0% | 100% |  |
 | 10.5–11.5% | 0.1% | 100% |  |
-| 11.5–12.5% | 3% | 99.9% |  |
-| 12.5–13.5% | 38% | 97% |  |
-| 13.5–14.5% | 44% | 59% | Median |
-| 14.5–15.5% | 13% | 15% |  |
-| 15.5–16.5% | 2% | 2% |  |
+| 11.5–12.5% | 2% | 99.9% |  |
+| 12.5–13.5% | 22% | 98% |  |
+| 13.5–14.5% | 49% | 76% | Median |
+| 14.5–15.5% | 24% | 27% |  |
+| 15.5–16.5% | 3% | 3% |  |
 | 16.5–17.5% | 0.1% | 0.1% |  |
 | 17.5–18.5% | 0% | 0% |  |
 
@@ -126,12 +126,12 @@ Only polls for which at least the sample size has been published are included in
 | 9.5–10.5% | 0% | 100% |  |
 | 10.5–11.5% | 0% | 100% |  |
 | 11.5–12.5% | 0% | 100% |  |
-| 12.5–13.5% | 0.1% | 100% |  |
-| 13.5–14.5% | 4% | 99.9% |  |
-| 14.5–15.5% | 34% | 96% |  |
-| 15.5–16.5% | 46% | 63% | Median |
-| 16.5–17.5% | 14% | 17% |  |
-| 17.5–18.5% | 2% | 2% |  |
+| 12.5–13.5% | 0.2% | 100% |  |
+| 13.5–14.5% | 6% | 99.8% |  |
+| 14.5–15.5% | 34% | 93% |  |
+| 15.5–16.5% | 42% | 60% | Median |
+| 16.5–17.5% | 15% | 18% |  |
+| 17.5–18.5% | 2% | 3% |  |
 | 18.5–19.5% | 0.2% | 0.2% |  |
 | 19.5–20.5% | 0% | 0% |  |
 
@@ -148,10 +148,10 @@ Only polls for which at least the sample size has been published are included in
 | 3.5–4.5% | 0% | 100% |  |
 | 4.5–5.5% | 0% | 100% |  |
 | 5.5–6.5% | 0.2% | 100% |  |
-| 6.5–7.5% | 7% | 99.8% |  |
-| 7.5–8.5% | 32% | 93% |  |
-| 8.5–9.5% | 51% | 61% | Median |
-| 9.5–10.5% | 10% | 10% |  |
+| 6.5–7.5% | 8% | 99.8% |  |
+| 7.5–8.5% | 45% | 92% | Median |
+| 8.5–9.5% | 42% | 47% |  |
+| 9.5–10.5% | 5% | 5% |  |
 | 10.5–11.5% | 0.1% | 0.1% |  |
 | 11.5–12.5% | 0% | 0% |  |
 
@@ -175,11 +175,11 @@ Only polls for which at least the sample size has been published are included in
 | 10.5–11.5% | 0% | 100% |  |
 | 11.5–12.5% | 0% | 100% |  |
 | 12.5–13.5% | 0% | 100% |  |
-| 13.5–14.5% | 3% | 100% |  |
-| 14.5–15.5% | 29% | 97% |  |
-| 15.5–16.5% | 33% | 67% | Median |
-| 16.5–17.5% | 22% | 34% |  |
-| 17.5–18.5% | 10% | 12% |  |
+| 13.5–14.5% | 2% | 100% |  |
+| 14.5–15.5% | 19% | 98% |  |
+| 15.5–16.5% | 38% | 79% | Median |
+| 16.5–17.5% | 28% | 41% |  |
+| 17.5–18.5% | 11% | 13% |  |
 | 18.5–19.5% | 2% | 2% |  |
 | 19.5–20.5% | 0.1% | 0.1% |  |
 | 20.5–21.5% | 0% | 0% |  |
@@ -210,12 +210,12 @@ Only polls for which at least the sample size has been published are included in
 | 16.5–17.5% | 0% | 100% |  |
 | 17.5–18.5% | 0% | 100% |  |
 | 18.5–19.5% | 0.7% | 100% |  |
-| 19.5–20.5% | 5% | 99.3% |  |
-| 20.5–21.5% | 17% | 94% |  |
-| 21.5–22.5% | 30% | 77% | Median |
-| 22.5–23.5% | 36% | 47% |  |
-| 23.5–24.5% | 11% | 12% |  |
-| 24.5–25.5% | 0.6% | 0.6% |  |
+| 19.5–20.5% | 6% | 99.3% |  |
+| 20.5–21.5% | 21% | 94% |  |
+| 21.5–22.5% | 37% | 73% | Median |
+| 22.5–23.5% | 28% | 36% |  |
+| 23.5–24.5% | 8% | 8% |  |
+| 24.5–25.5% | 0.7% | 0.7% |  |
 | 25.5–26.5% | 0% | 0% |  |
 
 ### Vasemmistoliitto (GUE/NGL)
@@ -234,11 +234,11 @@ Only polls for which at least the sample size has been published are included in
 | 6.5–7.5% | 0% | 100% |  |
 | 7.5–8.5% | 0% | 100% |  |
 | 8.5–9.5% | 0% | 100% |  |
-| 9.5–10.5% | 0.4% | 100% |  |
-| 10.5–11.5% | 15% | 99.6% |  |
-| 11.5–12.5% | 55% | 84% | Median |
-| 12.5–13.5% | 25% | 30% |  |
-| 13.5–14.5% | 4% | 4% |  |
+| 9.5–10.5% | 0.6% | 100% |  |
+| 10.5–11.5% | 15% | 99.4% |  |
+| 11.5–12.5% | 49% | 84% | Median |
+| 12.5–13.5% | 30% | 36% |  |
+| 13.5–14.5% | 5% | 5% |  |
 | 14.5–15.5% | 0.3% | 0.3% |  |
 | 15.5–16.5% | 0% | 0% |  |
 
@@ -250,9 +250,9 @@ Only polls for which at least the sample size has been published are included in
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 5% | 100% |  |
-| 2.5–3.5% | 85% | 95% | Median |
-| 3.5–4.5% | 9% | 9% |  |
+| 1.5–2.5% | 24% | 100% |  |
+| 2.5–3.5% | 68% | 76% | Median |
+| 3.5–4.5% | 8% | 8% |  |
 | 4.5–5.5% | 0.1% | 0.1% |  |
 | 5.5–6.5% | 0% | 0% |  |
 
@@ -268,9 +268,9 @@ Only polls for which at least the sample size has been published are included in
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | <a href="#vasemmistoliitto-(gue/ngl)">Vasemmistoliitto (GUE/NGL)</a> | 0 | 2 | 2 |2 | 2 | 2 |
-| <a href="#vihreä-liitto-(greens/efa)">Vihreä liitto (Greens/EFA)</a> | 0 | 1 | 1 |1 | 1–2 | 1–2 |
+| <a href="#vihreä-liitto-(greens/efa)">Vihreä liitto (Greens/EFA)</a> | 0 | 1 | 1 |1 | 1 | 1–2 |
 | <a href="#suomen-sosialidemokraattinen-puolue-(s&d)">Suomen Sosialidemokraattinen Puolue (S&D)</a> | 0 | 4 | 4 |4 | 4 | 3–5 |
-| <a href="#suomen-keskusta-(re)">Suomen Keskusta (RE)</a> | 0 | 2 | 2 |2–3 | 2–3 | 2–3 |
+| <a href="#suomen-keskusta-(re)">Suomen Keskusta (RE)</a> | 0 | 2 | 2–3 |2–3 | 2–3 | 2–3 |
 | <a href="#svenska-folkpartiet-i-finland-(re)">Svenska folkpartiet i Finland (RE)</a> | 0 | 0 | 0 |0 | 0 | 0–1 |
 | <a href="#kansallinen-kokoomus-(epp)">Kansallinen Kokoomus (EPP)</a> | 0 | 3 | 3 |2–3 | 2–3 | 2–3 |
 | <a href="#kristillisdemokraatit-(epp)">Kristillisdemokraatit (EPP)</a> | 0 | 0 | 0 |0 | 0 | 0 |
@@ -302,8 +302,8 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 97% | 100% | Median |
-| 2 | 3% | 3% |  |
+| 1 | 98.8% | 100% | Median |
+| 2 | 1.2% | 1.2% |  |
 | 3 | 0% | 0% |  |
 
 ### Suomen Sosialidemokraattinen Puolue (S&D)
@@ -317,8 +317,8 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 1.4% | 100% |  |
-| 4 | 97% | 98.6% | Median |
+| 3 | 2% | 100% |  |
+| 4 | 97% | 98% | Median |
 | 5 | 1.3% | 1.3% |  |
 | 6 | 0% | 0% |  |
 
@@ -332,8 +332,8 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 94% | 100% | Median |
-| 3 | 6% | 6% |  |
+| 2 | 90% | 100% | Median |
+| 3 | 10% | 10% |  |
 | 4 | 0% | 0% |  |
 
 ### Svenska folkpartiet i Finland (RE)
@@ -344,8 +344,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 99.2% | 100% | Last Result, Median |
-| 1 | 0.8% | 0.8% |  |
+| 0 | 98.8% | 100% | Last Result, Median |
+| 1 | 1.2% | 1.2% |  |
 | 2 | 0% | 0% |  |
 
 ### Kansallinen Kokoomus (EPP)
@@ -358,8 +358,8 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 5% | 100% |  |
-| 3 | 95% | 95% | Median |
+| 2 | 9% | 100% |  |
+| 3 | 91% | 91% | Median |
 | 4 | 0% | 0% |  |
 
 ### Kristillisdemokraatit (EPP)
@@ -421,9 +421,9 @@ Only polls for which at least the sample size has been published are included in
 | Suomen Sosialidemokraattinen Puolue (S&D) | 0 | 4 | 0% | 4 | 4 | 4 | 3–5 |
 | Kansallinen Kokoomus (EPP) – Kristillisdemokraatit (EPP) | 0 | 3 | 0% | 3 | 2–3 | 2–3 | 2–3 |
 | Perussuomalaiset (ECR) – Sininen tulevaisuus (ECR) | 0 | 3 | 0% | 3 | 3 | 2–3 | 2–3 |
-| Suomen Keskusta (RE) – Svenska folkpartiet i Finland (RE) | 0 | 2 | 0% | 2 | 2–3 | 2–3 | 2–3 |
+| Suomen Keskusta (RE) – Svenska folkpartiet i Finland (RE) | 0 | 2 | 0% | 2–3 | 2–3 | 2–3 | 2–3 |
 | Vasemmistoliitto (GUE/NGL) | 0 | 2 | 0% | 2 | 2 | 2 | 2 |
-| Vihreä liitto (Greens/EFA) | 0 | 1 | 0% | 1 | 1 | 1–2 | 1–2 |
+| Vihreä liitto (Greens/EFA) | 0 | 1 | 0% | 1 | 1 | 1 | 1–2 |
 | Liike Nyt (NI) | 0 | 0 | 0% | 0 | 0 | 0 | 0 |
 | Valta kuuluu kansalle (*) | 0 | 0 | 0% | 0 | 0 | 0 | 0 |
 
@@ -436,8 +436,8 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 1.4% | 100% |  |
-| 4 | 97% | 98.6% | Median |
+| 3 | 2% | 100% |  |
+| 4 | 97% | 98% | Median |
 | 5 | 1.3% | 1.3% |  |
 | 6 | 0% | 0% |  |
 
@@ -449,8 +449,8 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 5% | 100% |  |
-| 3 | 95% | 95% | Median |
+| 2 | 9% | 100% |  |
+| 3 | 91% | 91% | Median |
 | 4 | 0% | 0% |  |
 
 ### Perussuomalaiset (ECR) – Sininen tulevaisuus (ECR)
@@ -474,8 +474,8 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 93% | 100% | Median |
-| 3 | 7% | 7% |  |
+| 2 | 89% | 100% | Median |
+| 3 | 11% | 11% |  |
 | 4 | 0% | 0% |  |
 
 ### Vasemmistoliitto (GUE/NGL)
@@ -497,8 +497,8 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 97% | 100% | Median |
-| 2 | 3% | 3% |  |
+| 1 | 98.8% | 100% | Median |
+| 2 | 1.2% | 1.2% |  |
 | 3 | 0% | 0% |  |
 
 ### Liike Nyt (NI)
@@ -523,4 +523,4 @@ Only polls for which at least the sample size has been published are included in
 + **Number of polls included in this average:** 2
 + **Lowest number of simulations done in a poll included in this average:** 2,097,152
 + **Total number of simulations done in the polls included in this average:** 4,194,304
-+ **Error estimate:** 1.10%
++ **Error estimate:** 1.68%

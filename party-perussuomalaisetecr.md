@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 16.0% | 14.9–17.7% | 14.7–18.1% | 14.5–18.4% | 14.1–19.1% |
+| N/A | [Poll Average](average.html) | 16.3% | 15.1–17.7% | 14.9–18.1% | 14.6–18.4% | 14.1–19.1% |
+| [16 November–12 December 2026](2026-12-12-Verian.html) | Verian <br> Helsingin Sanomat | 15.8% | 14.9–16.8% | 14.6–17.0% | 14.4–17.3% | 14.0–17.7% |
 | [4 November–1 December 2026](2026-12-01-Taloustutkimus.html) | Taloustutkimus <br> Yle | 16.9% | 15.8–18.1% | 15.5–18.5% | 15.2–18.8% | 14.6–19.4% |
 | [20 October–11 November 2026](2026-11-11-Verian.html) | Verian <br> Helsingin Sanomat | 15.4% | 14.7–16.2% | 14.5–16.4% | 14.3–16.6% | 14.0–16.9% |
 | [12 October–3 November 2026](2026-11-03-Taloustutkimus.html) | Taloustutkimus <br> Yle | 16.7% | 15.6–18.0% | 15.3–18.3% | 15.0–18.6% | 14.4–19.2% |
@@ -91,11 +92,11 @@ The following table shows the probability mass function per percentage block of 
 | 10.5–11.5% | 0% | 100% |  |
 | 11.5–12.5% | 0% | 100% |  |
 | 12.5–13.5% | 0% | 100% |  |
-| 13.5–14.5% | 3% | 100% |  |
-| 14.5–15.5% | 29% | 97% |  |
-| 15.5–16.5% | 33% | 67% | Median |
-| 16.5–17.5% | 22% | 34% |  |
-| 17.5–18.5% | 10% | 12% |  |
+| 13.5–14.5% | 2% | 100% |  |
+| 14.5–15.5% | 19% | 98% |  |
+| 15.5–16.5% | 38% | 79% | Median |
+| 16.5–17.5% | 28% | 41% |  |
+| 17.5–18.5% | 11% | 13% |  |
 | 18.5–19.5% | 2% | 2% |  |
 | 19.5–20.5% | 0.1% | 0.1% |  |
 | 20.5–21.5% | 0% | 0% |  |
@@ -110,6 +111,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 3 | 3 | 3 | 2–3 | 2–3 |
+| [16 November–12 December 2026](2026-12-12-Verian.html) | Verian <br> Helsingin Sanomat | 3 | 3 | 2–3 | 2–3 | 2–3 |
 | [4 November–1 December 2026](2026-12-01-Taloustutkimus.html) | Taloustutkimus <br> Yle | 3 | 3 | 3 | 3 | 2–3 |
 | [20 October–11 November 2026](2026-11-11-Verian.html) | Verian <br> Helsingin Sanomat | 3 | 3 | 2–3 | 2–3 | 2–3 |
 | [12 October–3 November 2026](2026-11-03-Taloustutkimus.html) | Taloustutkimus <br> Yle | 3 | 3 | 3 | 3 | 2–3 |
