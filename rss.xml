@@ -8,7 +8,37 @@
     <title>All Registered Polls for the European Parliament</title>
     <link>https://filipvanlaenen.github.io/finnish_ep_polls</link>
     <description>All Registered Polls for the European Parliament</description>
-    <pubDate>Sat, 05 Dec 2026 19:59:56 +0100</pubDate>
+    <pubDate>Thu, 24 Dec 2026 23:40:34 +0100</pubDate>
+    <item>
+      <title>Opinion Poll by Verian for Helsingin Sanomat, 16 November–12 December 2026 – Seat Projections for the Parties</title>
+      <link>https://filipvanlaenen.github.io/finnish_ep_polls/2026-12-12-Verian.html#seats</link>
+      <description>&lt;ul&gt;&lt;li&gt;Liike Nyt (NI): 0 seats&lt;/li&gt;&lt;li&gt;Svenska folkpartiet i Finland (RE): 0 seats&lt;/li&gt;&lt;li&gt;Suomen Keskusta (RE): 2–3 seats&lt;/li&gt;&lt;li&gt;Kansallinen Kokoomus (EPP): 2–3 seats&lt;/li&gt;&lt;li&gt;Vihreä liitto (Greens/EFA): 1 seats&lt;/li&gt;&lt;li&gt;Perussuomalaiset (ECR): 2–3 seats&lt;/li&gt;&lt;li&gt;Suomen Sosialidemokraattinen Puolue (S&amp;amp;D): 4 seats&lt;/li&gt;&lt;li&gt;Vasemmistoliitto (GUE/NGL): 2 seats&lt;/li&gt;&lt;li&gt;Kristillisdemokraatit (EPP): 0 seats&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/finnish_ep_polls/2026-12-12-Verian-seats.png"
+        length="236791"
+        type="image/png"/>
+      <pubDate>Thu, 24 Dec 2026 23:40:34 +0100</pubDate>
+      <dc:date>2026-12-24T23:40:34.103763+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Verian for Helsingin Sanomat, 16 November–12 December 2026 – Seat Projections for a Selection of Coalitions</title>
+      <link>https://filipvanlaenen.github.io/finnish_ep_polls/2026-12-12-Verian.html#coalitions</link>
+      <description>TBD</description>
+      <enclosure url="https://filipvanlaenen.github.io/finnish_ep_polls/2026-12-12-Verian-coalitions-seats.png"
+        length="179727"
+        type="image/png"/>
+      <pubDate>Thu, 24 Dec 2026 23:40:34 +0100</pubDate>
+      <dc:date>2026-12-24T23:40:34.103763+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Verian for Helsingin Sanomat, 16 November–12 December 2026 – Voting Intentions</title>
+      <link>https://filipvanlaenen.github.io/finnish_ep_polls/2026-12-12-Verian.html</link>
+      <description>&lt;ul&gt;&lt;li&gt;Liike Nyt (NI): 2.0–3.3%&lt;/li&gt;&lt;li&gt;Svenska folkpartiet i Finland (RE): 3.3–4.8%&lt;/li&gt;&lt;li&gt;Suomen Keskusta (RE): 12.8–15.5%&lt;/li&gt;&lt;li&gt;Kansallinen Kokoomus (EPP): 14.1–17.0%&lt;/li&gt;&lt;li&gt;Vihreä liitto (Greens/EFA): 7.6–9.9%&lt;/li&gt;&lt;li&gt;Perussuomalaiset (ECR): 14.4–17.3%&lt;/li&gt;&lt;li&gt;Suomen Sosialidemokraattinen Puolue (S&amp;amp;D): 21.0–24.3%&lt;/li&gt;&lt;li&gt;Vasemmistoliitto (GUE/NGL): 10.9–13.5%&lt;/li&gt;&lt;li&gt;Kristillisdemokraatit (EPP): 2.0–3.3%&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/finnish_ep_polls/2026-12-12-Verian.png"
+        length="305364"
+        type="image/png"/>
+      <pubDate>Thu, 24 Dec 2026 23:40:34 +0100</pubDate>
+      <dc:date>2026-12-24T23:40:34.103763+01:00</dc:date>
+    </item>
     <item>
       <title>Opinion Poll by Taloustutkimus for Yle, 4 November–1 December 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/finnish_ep_polls/2026-12-01-Taloustutkimus.html#seats</link>
@@ -1779,6 +1809,6 @@
       <pubDate>Tue, 16 Jul 2024 19:20:37 +0200</pubDate>
       <dc:date>2024-07-16T19:20:37.575449+02:00</dc:date>
     </item>
-    <dc:date>2026-12-05T19:59:56.977146+01:00</dc:date>
+    <dc:date>2026-12-24T23:40:34.103763+01:00</dc:date>
   </channel>
 </rss>
